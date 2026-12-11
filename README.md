@@ -7,12 +7,6 @@ I am an MS in Management Information Systems (Business Intelligence and Analytic
 
 ## Featured Work
 
-### Establish baseline e-commerce profitability and dashboard design choices
-**Client:** E-Commerce Operations (Assignment 1) · **For:** Analytics & Dashboard Reviewers · **Decision:** how to structure an initial profitability dashboard and explain visual design choices
-**Recommendation:** Start with a clear baseline exploratory dashboard to surface profitability patterns and document design decisions upfront before layering on complex breakdowns.
-**Built with:** Excel, Tableau
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/ted.ketcham/viz/AdvancinginExcelandTableau-Pt_1_17896280066860/ExploratoryDashboard)
-
 ### Address negative profit margins on Tables across subcategories and states
 **Client:** E-Commerce Retail Operations · **For:** Merchandising & Profitability Leads · **Decision:** where profit margin erosion is concentrated by subcategory and state
 **Recommendation:** Standardize percentage labels on negative profit margins, reframe **Tables** as a margin drag rather than a loss leader, and investigate pricing or shipping costs on **Tables** (losing roughly $8.50 per $100 in sales).
